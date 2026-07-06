@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+config.json
+*.zip
+.terraform/
+terraform.tfstate*
+.tfvars
+node_modules/
+.DS_Store

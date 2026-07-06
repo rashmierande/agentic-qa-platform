@@ -1,0 +1,40 @@
+{
+  "test_management": {
+    "provider": "testrail",
+    "url": "https://your-instance.testrail.net",
+    "user": "your-email@company.com",
+    "api_key": "YOUR_API_KEY",
+    "project_id": "1",
+    "suite_id": "1"
+  },
+  "bug_tracker": {
+    "provider": "jira",
+    "url": "https://your-instance.atlassian.net",
+    "username": "your-email@company.com",
+    "token": "YOUR_API_TOKEN",
+    "project_key": "PROJ",
+    "label": "field-qa",
+    "default_assignee": "your-email@company.com"
+  },
+  "notifications": {
+    "provider": "slack",
+    "webhooks": {
+      "bugs": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+      "reports": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL2"
+    }
+  },
+  "state_store": {
+    "provider": "dynamodb",
+    "table_name": "qa-agent-dedup",
+    "region": "us-east-2"
+  },
+  "schedules": {
+    "auto_filer_minutes": 15,
+    "daily_health_utc": "16:00",
+    "daily_execution_utc": "00:00",
+    "regression_check_utc": ["17:00", "23:00"],
+    "weekly_report_day": "friday",
+    "weekly_report_utc": "17:00"
+  },
+  "run_name_format": "[Build:{version}][Tester:{name}][Site:{location}]"
+}
